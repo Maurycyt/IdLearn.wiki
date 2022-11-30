@@ -1,6 +1,6 @@
 # Why problem packages?
 
-Problem packages are a standardized way to add algorithmic problems to IdLearn. They are saved in the /home/user/.idlearn/problems/ directory and the user can edit these files. This allows for modding and exchange of custom problems between users.
+Problem packages are a standardized way to add algorithmic problems to IdLearn. They are saved in the `/home/user/.idlearn/problems/` directory and the user can edit these files. This allows for modding and exchange of custom problems between users.
 
 # Problem package structure
 
